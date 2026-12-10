@@ -12,6 +12,16 @@ export const SOFTWARE_TOOLS: ToolCardProps[] = [
         taskId: 1,
     },
     {
+        title: 'CoETL',
+        description:
+            'CoETL (collaborative Extract, Transform, Load) is a tool that allows multiple stakeholders to standardize data efficiently, enabling secure, collaborative data integration from diverse healthcare sources.',
+        version: 'release-v1.0.0',
+        codeLink: 'https://github.com/ieeta-mith/CoETL',
+        demoLink: undefined,
+        documentationLink: undefined,
+        taskId: 2,
+    },
+    {
         title: 'DataPrivScore',
         description:
             'Client-side web application that evaluates the privacy level of datasets using multiple privacy metrics, providing an aggregated privacy score called the Privacy Index and actionable recommendations for improvement.',
