@@ -141,6 +141,7 @@ function Index() {
 							key={member.name}
 							name={member.name}
 							role={member.role}
+              image={member.photo}
 							roleColor={member.roleColor}
 						/>
 					))}
