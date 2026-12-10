@@ -39,7 +39,7 @@ export const CoreResearchTasksCard = ({
 	);
 };
 
-const Photo = ({ name, photo, className }: { name: string; photo?: string; className: string }) => (
+export const Photo = ({ name, photo, className }: { name: string; photo?: string; className: string }) => (
 	<div className={`${className} bg-slate-200 rounded-full shrink-0 overflow-hidden`}>
 		{photo ? (
 			<img src={photo} alt={name} loading="lazy" className="w-full h-full object-cover" />
