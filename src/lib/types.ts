@@ -3,6 +3,7 @@ import type { ButtonHTMLAttributes, HTMLAttributes, ReactNode } from 'react';
 export interface AvatarInvestigatorProps {
 	name: string;
 	role: string;
+  image: string;
 	roleColor: string;
 }
 
