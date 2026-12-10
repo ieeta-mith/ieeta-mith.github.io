@@ -15,7 +15,7 @@ export const SOFTWARE_TOOLS: ToolCardProps[] = [
         title: 'CoETL',
         description:
             'CoETL (collaborative Extract, Transform, Load) is a tool that allows multiple stakeholders to standardize data efficiently, enabling secure, collaborative data integration from diverse healthcare sources.',
-        version: 'release-v1.0.0',
+        version: 'CoETL-v1.0.0',
         codeLink: 'https://github.com/ieeta-mith/CoETL',
         demoLink: undefined,
         documentationLink: undefined,
